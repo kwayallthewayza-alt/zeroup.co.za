@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zeroup.co.za/sitemap.xml
