@@ -25,7 +25,7 @@
    PICTURE: a large phone showing a live ad job: top-3 takes, discount code, sales counter.
    COLOUR and TYPE: ZeroUp sunrise (gold → flame → pink) on white; Sora titles, Geist body.
    LAYOUT: name → who it's for → numbers → how → businesses → creators → sign up → safety → FAQ → legal. */
-:root{color-scheme:light;--bg:#ffffff;--soft:#fbf8f3;--panel:#ffffff;--panel2:#f3eee6;--ink:#10131a;--ink2:#4a5263;--mute:#7a8191;--line:#e8e1d5;
+:root{color-scheme:light;--bg:#ffffff;--soft:#fbf8f3;--panel:#ffffff;--panel2:#f3eee6;--ink:#10131a;--ink2:#4a5263;--mute:#5f6675;--line:#e8e1d5;
 --gold:#ffb000;--flame:#ff5b2e;--pink:#ff3d8b;--ok:#12b886;--grad:linear-gradient(100deg,#ffb000,#ff5b2e 50%,#ff3d8b)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -39,7 +39,7 @@ p{margin:0}a{color:inherit}
 .soft{background:var(--soft)}
 .lede{font-size:clamp(17px,1.7vw,21px);color:var(--ink2);max-width:60ch}
 .head{display:grid;gap:16px;max-width:820px;margin-bottom:44px}
-.kicker{font-weight:700;color:var(--flame);font-size:16px}
+.kicker{font-weight:700;color:#c93a12;font-size:16px}
 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .btn{font:inherit;font-weight:700;font-size:17px;border-radius:999px;border:2px solid transparent;padding:15px 28px;min-height:54px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:transform .18s,box-shadow .25s}
 .btn:hover{transform:translateY(-2px)}
@@ -83,11 +83,11 @@ header.nav{position:fixed;top:0;left:0;right:0;z-index:40;padding-top:env(safe-a
 @keyframes float{50%{transform:translateY(-10px)}}
 .screen{border-radius:34px;overflow:hidden;background:#fbf8f3;display:grid;gap:12px;padding:16px 14px 18px}
 .notch{width:90px;height:22px;border-radius:99px;background:#0f1218;margin:-6px auto 2px}
-.scr-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:600;color:#7a8191}
+.scr-top{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:600;color:#5f6675}
 .live{display:inline-flex;gap:6px;align-items:center;background:#10131a;color:#fff;padding:4px 9px;border-radius:99px;font-size:11px}
 .live i{width:6px;height:6px;border-radius:50%;background:var(--ok)}
-.screen h4{font:700 16px/1.2 Sora,sans-serif;letter-spacing:-.02em;margin:0}
-.sgrid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #e8e1d5;border-radius:12px;overflow:hidden;font-size:11px;color:#7a8191}
+.screen h4,.screen .sh{font:700 16px/1.2 Sora,sans-serif;letter-spacing:-.02em;margin:0}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid #e8e1d5;border-radius:12px;overflow:hidden;font-size:11px;color:#5f6675}
 .sgrid div{padding:8px;border-right:1px solid #e8e1d5;display:grid;gap:1px}.sgrid div:last-child{border:0}
 .sgrid b{font:700 14px Sora,sans-serif;color:#10131a;white-space:nowrap}
 .tk{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
@@ -98,7 +98,7 @@ header.nav{position:fixed;top:0;left:0;right:0;z-index:40;padding-top:env(safe-a
 .codebox{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:12px;background:#10131a;color:#fff;font:700 12px ui-monospace,Menlo,monospace}
 .codebox em{font-style:normal;font:700 15px Sora,sans-serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .chip{position:absolute;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 16px;display:flex;gap:12px;align-items:center;font-weight:700;font-size:15px;box-shadow:0 24px 50px -20px rgba(16,19,26,.35);animation:bob 7s ease-in-out infinite;white-space:nowrap}
-.chip small{display:block;font-weight:500;font-size:12px;color:#7a8191}
+.chip small{display:block;font-weight:500;font-size:12px;color:#5f6675}
 .chip .ic{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:#fff;font-weight:800;flex:none}
 .c1{left:0;top:70px}.c1 .ic{background:var(--ok)}
 .c2{right:-6px;bottom:90px;animation-delay:-3.5s}.c2 .ic{background:var(--grad)}
@@ -201,7 +201,7 @@ summary::after{content:"+";font:700 26px/1 Sora,sans-serif;color:var(--flame);tr
 details[open] summary::after{transform:rotate(45deg)}
 details>p{color:var(--ink2);margin-top:10px;font-size:16px}
 .legal-doc{margin-top:14px;color:var(--ink2);font-size:15.5px;display:grid;gap:10px;max-width:78ch}
-.legal-doc h4{font:700 16px Sora,sans-serif;color:var(--ink);margin:10px 0 0}
+.legal-doc h4,.legal-doc h3{font:700 16px Sora,sans-serif;letter-spacing:normal;color:var(--ink);margin:10px 0 0}
 .legal-doc ol,.legal-doc ul{margin:0;padding-left:22px;display:grid;gap:6px}
 .updated{font-size:14px;color:var(--mute)}
 
@@ -237,9 +237,9 @@ footer{border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-
 .logo .sub{font:600 15px Geist,sans-serif;letter-spacing:0;color:var(--mute);margin-left:4px}
 .badge{font:800 clamp(22px,2.6vw,30px) Sora,sans-serif;letter-spacing:-.03em;margin-top:-14px;padding:4px 16px;border-radius:999px;background:var(--ink);color:#fff;width:max-content}
 .qa{background:#fff;border:1px solid #e8e1d5;border-radius:12px;padding:10px 12px;font-size:13px}
-.qa span{font-size:11px;color:#7a8191;font-weight:600}.qa p{font-weight:600;color:#10131a;margin-top:2px}
-.meter{display:grid;gap:4px;font-size:12px}.meter div{display:flex;justify-content:space-between;color:#7a8191}.meter b{color:#10131a}
-.btn .px,.btn .px small{color:inherit!important}.meter b{color:#12a150!important}.meter i{display:block;height:7px;border-radius:9px;background:var(--grad)}
+.qa span{font-size:11px;color:#5f6675;font-weight:600}.qa p{font-weight:600;color:#10131a;margin-top:2px}
+.meter{display:grid;gap:4px;font-size:12px}.meter div{display:flex;justify-content:space-between;color:#5f6675}.meter b{color:#0b7a3b;color:#10131a}
+.btn .px,.btn .px small{color:inherit!important}.meter b{color:#0b7a3b!important}.meter i{display:block;height:7px;border-radius:9px;background:var(--grad)}
 .learn{grid-template-columns:1fr;margin-top:0}
 .packs .card{gap:14px;position:relative}
 .packs .big{font-size:48px}
@@ -248,7 +248,7 @@ footer{border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-
 .mini{list-style:none;margin:0;padding:0;display:grid;gap:8px;color:var(--ink2);font-size:16px}
 .mini li{display:flex;gap:10px}.mini li::before{content:"✓";color:var(--ok);font-weight:800}
 .packs .btn{justify-self:start;margin-top:auto}
-.save{display:inline-block;width:max-content;font:700 14px Geist,system-ui,sans-serif;color:#12b886;background:#e7f8f1;padding:4px 10px;border-radius:999px;margin-top:-6px}
+.save{display:inline-block;width:max-content;font:700 14px Geist,system-ui,sans-serif;color:#0a7a55;background:#e7f8f1;padding:4px 10px;border-radius:999px;margin-top:-6px}
 .addons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:22px}
 .addon{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
 .addon b{font:800 20px Sora,system-ui,sans-serif;white-space:nowrap}
@@ -341,7 +341,7 @@ footer{border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-
 @media(max-width:820px){.cur select{padding:8px 10px;font-size:13px;margin-right:6px}}
 .hero .px small{display:none}
 @media(max-width:600px){header.nav .btn.primary{display:none}.cur select{max-width:170px}}
-.cur select{background:#FFF3EE!important;color:#E8481F!important;border:1.5px solid #FFC9B5!important;font-weight:700!important;box-shadow:none!important}.cur select:hover{background:#FFE9E0!important;border-color:#FF5A36!important}
+.cur select{background:#FFF3EE!important;color:#c93a12!important;border:1.5px solid #FFC9B5!important;font-weight:700!important;box-shadow:none!important}.cur select:hover{background:#FFE9E0!important;border-color:#FF5A36!important}
 .cur select option{color:#111318;background:#fff}
 .px{color:#FF5A36;-webkit-text-fill-color:#FF5A36}
 .card.hot .px,.opt-card.hot .px{color:inherit;-webkit-text-fill-color:inherit}
@@ -377,6 +377,7 @@ footer{border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-
     <a class="btn primary" href="https://form.jotform.com/263266198039567" target="_blank" rel="noopener">Book now</a>
   </div>
 </header>
+<main id="main">
 
 <section class="hero has-photo" id="top">
   <div class="bgphoto hero" style="--img:url('hero-video-call.jpg');--pos:0% 35%" aria-hidden="true"></div>
@@ -397,7 +398,7 @@ footer{border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-
       <div class="phone"><div class="screen">
         <div class="notch"></div>
         <div class="scr-top"><span class="live"><i></i>Interview Ready</span><span>30 min</span></div>
-        <h4>Session: bricklayer, Gqeberha</h4>
+        <p class="sh">Session: bricklayer, Gqeberha</p>
         
                 <div class="meter"><div><span>CV updated</span><b>✓ Done</b></div><i style="width:100%"></i></div>
         <div class="meter"><div><span>Interview practised</span><b>✓ Done</b></div><i style="width:100%"></i></div>
@@ -528,26 +529,26 @@ footer{border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-
     <div class="faq">
       <details id="terms"><summary>Terms of Use</summary><div class="legal-doc">
         <p>ZeroUp provides interview coaching and CV writing, and keeps a free talent list. Sessions are run by coaches with HR and recruitment experience. Contact: zeroupoffice@gmail.com.</p><p>You must be 18 or older to use ZeroUp.</p>
-        <h4>Coaching packages</h4><ul><li>Packages are optional coaching services. We don’t guarantee any interview, job offer or income, and buying a package doesn’t decide whether you’re referred for work.</li><li>Prices are charged in South African rand (ZAR) through a secure Paystack payment page after you book. Prices shown in other currencies are approximate, and your bank or card provider does the conversion.</li><li>Cooling-off: you may cancel any purchase within 7 days for a full refund, as allowed by South Africa’s Electronic Communications and Transactions Act. This right ends once a session has taken place, or once work made specially for you (such as your CV) has started with your agreement.</li><li>After that, you get a full refund if you cancel at least 24 hours before your session. Sessions already delivered, CVs once the first draft is sent, and PDF guides once emailed are not refundable.</li><li>To reschedule, tell us at least 24 hours before. A missed session without notice counts as used.</li><li>Coaching sessions are recorded for quality checks, with your agreement on the booking form. Recordings are kept private, deleted after 90 days and never shown to businesses. A final video profile is only shared with a business after you agree to that specific share.</li></ul>
-        <h4>Talent list</h4><ul><li>Joining is free. We never charge workers any fee to be referred, introduced or placed.</li><li>We may show businesses an anonymous summary of your profile. We only share your name, contact details and CV with a specific business after you agree.</li><li>You can leave the list at any time.</li></ul>
-        <h4>Businesses</h4><ul><li>Hiring requests are free to send. ZeroUp does not currently charge placement or introduction fees. If this changes, it will only be once ZeroUp is registered as required by law, and any fee will be agreed with the business in writing before candidate details are shared.</li><li>Businesses make their own hiring decisions and are responsible for their own checks, contracts and legal obligations as employers.</li></ul>
-        <h4>Payments and disputes</h4><ul><li>If something goes wrong with a payment or service, please email zeroupoffice@gmail.com first so we can fix it or refund you under these terms.</li><li>If a card chargeback is raised for a service that was delivered, we may share proof of delivery (booking, session record or emailed files) with the payment provider.</li></ul>
-        <h4>Your CV, our materials</h4><ul><li>The CV we write for you is yours to use however you like.</li><li>Answer guides, templates and coaching materials stay ZeroUp’s property. They are for your personal use only and may not be resold, shared publicly or copied for others.</li></ul>
-        <h4>Conduct</h4><p>Please treat coaches with respect and give true information about yourself and your experience. We may end a session or cancel a booking, with a refund for anything not delivered, if someone is abusive or misuses the service.</p>
-        <h4>Messages from us</h4><p>We email you about your bookings and services. Job alerts and offers are only sent if you ticked to receive them, and you can stop them at any time by replying “stop” or emailing us.</p>
-        <h4>General</h4><p>To the extent the law allows, our liability is limited to the amount you paid us. Your rights under consumer protection law are not affected. South African law applies, and complaints are handled as set out in Business details. We may update these terms; the version shown when you book applies to that booking. Last updated: 29 November 2026.</p>
+        <h3>Coaching packages</h3><ul><li>Packages are optional coaching services. We don’t guarantee any interview, job offer or income, and buying a package doesn’t decide whether you’re referred for work.</li><li>Prices are charged in South African rand (ZAR) through a secure Paystack payment page after you book. Prices shown in other currencies are approximate, and your bank or card provider does the conversion.</li><li>Cooling-off: you may cancel any purchase within 7 days for a full refund, as allowed by South Africa’s Electronic Communications and Transactions Act. This right ends once a session has taken place, or once work made specially for you (such as your CV) has started with your agreement.</li><li>After that, you get a full refund if you cancel at least 24 hours before your session. Sessions already delivered, CVs once the first draft is sent, and PDF guides once emailed are not refundable.</li><li>To reschedule, tell us at least 24 hours before. A missed session without notice counts as used.</li><li>Coaching sessions are recorded for quality checks, with your agreement on the booking form. Recordings are kept private, deleted after 90 days and never shown to businesses. A final video profile is only shared with a business after you agree to that specific share.</li></ul>
+        <h3>Talent list</h3><ul><li>Joining is free. We never charge workers any fee to be referred, introduced or placed.</li><li>We may show businesses an anonymous summary of your profile. We only share your name, contact details and CV with a specific business after you agree.</li><li>You can leave the list at any time.</li></ul>
+        <h3>Businesses</h3><ul><li>Hiring requests are free to send. ZeroUp does not currently charge placement or introduction fees. If this changes, it will only be once ZeroUp is registered as required by law, and any fee will be agreed with the business in writing before candidate details are shared.</li><li>Businesses make their own hiring decisions and are responsible for their own checks, contracts and legal obligations as employers.</li></ul>
+        <h3>Payments and disputes</h3><ul><li>If something goes wrong with a payment or service, please email zeroupoffice@gmail.com first so we can fix it or refund you under these terms.</li><li>If a card chargeback is raised for a service that was delivered, we may share proof of delivery (booking, session record or emailed files) with the payment provider.</li></ul>
+        <h3>Your CV, our materials</h3><ul><li>The CV we write for you is yours to use however you like.</li><li>Answer guides, templates and coaching materials stay ZeroUp’s property. They are for your personal use only and may not be resold, shared publicly or copied for others.</li></ul>
+        <h3>Conduct</h3><p>Please treat coaches with respect and give true information about yourself and your experience. We may end a session or cancel a booking, with a refund for anything not delivered, if someone is abusive or misuses the service.</p>
+        <h3>Messages from us</h3><p>We email you about your bookings and services. Job alerts and offers are only sent if you ticked to receive them, and you can stop them at any time by replying “stop” or emailing us.</p>
+        <h3>General</h3><p>To the extent the law allows, our liability is limited to the amount you paid us. Your rights under consumer protection law are not affected. South African law applies, and complaints are handled as set out in Business details. We may update these terms; the version shown when you book applies to that booking. Last updated: 29 November 2026.</p>
       </div></details>
       <details id="privacy"><summary>Privacy Policy</summary><div class="legal-doc">
         <p>Luke Petrelis, trading as ZeroUp, is the responsible party for your personal information under South Africa’s Protection of Personal Information Act (POPIA). Our address is in Business details, and you can reach us at zeroupoffice@gmail.com. Where visitors are in the European Union or United Kingdom, we also follow the GDPR. ZeroUp is for people aged 18 and over. We don’t knowingly collect information from children, and we delete it if we learn someone is younger. Last updated: 29 November 2026.</p>
-        <h4>What we collect</h4><p>Name, email, phone, country and city, time zone, the work you’re looking for, your experience, your CV and documents you choose to share, session notes, session recordings and, if you choose to make one, your video profile. From businesses: contact details and the roles they’re hiring for.</p>
-        <h4>Why, and our legal basis</h4><p>To deliver the coaching you book and take payment (needed to carry out our agreement with you), to keep you on the talent list and send job alerts (your consent, which you can withdraw at any time), to keep payment and invoice records (the law requires it), and to keep accounts secure and check the quality of our coaching (our legitimate interests).</p>
-        <h4>Who sees it</h4><p>Luke Petrelis and the coach assigned to you. Businesses may see an anonymous summary of your profile. We only share your name, contact details and CV with a specific business after asking you. We never sell your information.</p><h4>Who handles it for us, and where</h4><ul><li>Jotform: our forms and the files you upload (USA and EU)</li><li>Paystack: card and other payments. We never see your card number</li><li>Google: email, calendar bookings, Google Meet sessions and private storage of session recordings (USA)</li><li>GitHub Pages: hosts this website (USA)</li></ul><p>Some of these are outside South Africa. They are bound by their own data protection terms, or the transfer is needed to give you the service you asked for.</p>
-        <h4>How we protect it</h4><p>Access is limited to the owner and the coach assigned to you. Our accounts use strong passwords and two-step sign-in where available, the site uses encrypted connections, and we never see or store card details. If a breach affects your information, we will tell you and the Information Regulator as POPIA requires.</p>
-        <h4>Your consent</h4><p>Our forms ask you to agree before we store anything, and we ask again before sharing your details with any business.</p>
-        <h4>How long we keep it</h4><ul><li>Coaching records (bookings, CVs, session notes): up to 2 years</li><li>Session recordings: 90 days</li><li>Booking details of people who never paid: 12 months</li><li>Talent list details and video profiles: until you ask to be removed</li><li>Payment and invoice records: 5 years, as tax law requires, even after everything else is deleted</li></ul><p>After that we delete or anonymise them.</p>
-        <h4>Cookies and tracking</h4><p>Our website doesn’t use advertising pixels or tracking cookies. If that changes, we will ask for your consent first and update this policy.</p>
-        <h4>Automated decisions</h4><p>No decision about you is made by a computer alone. A person reviews every booking, profile and referral.</p>
-        <h4>Your rights</h4><p>You can ask for a copy of your information, ask us to correct or delete it, object to how we use it, withdraw a consent, or leave the talent list, at any time. Email zeroupoffice@gmail.com from the address you used with us, and we reply within 30 days. When you ask us to delete, we keep only the payment records the law requires. Information Officer: Luke Petrelis.</p><h4>Complaints</h4><p>If you’re unhappy with how we handled your information, please tell us first. You can also complain to South Africa’s Information Regulator (inforegulator.org.za, POPIAComplaints@inforegulator.org.za) or, if you’re in the EU or UK, to your local data protection authority.</p>
+        <h3>What we collect</h3><p>Name, email, phone, country and city, time zone, the work you’re looking for, your experience, your CV and documents you choose to share, session notes, session recordings and, if you choose to make one, your video profile. From businesses: contact details and the roles they’re hiring for.</p>
+        <h3>Why, and our legal basis</h3><p>To deliver the coaching you book and take payment (needed to carry out our agreement with you), to keep you on the talent list and send job alerts (your consent, which you can withdraw at any time), to keep payment and invoice records (the law requires it), and to keep accounts secure and check the quality of our coaching (our legitimate interests).</p>
+        <h3>Who sees it</h3><p>Luke Petrelis and the coach assigned to you. Businesses may see an anonymous summary of your profile. We only share your name, contact details and CV with a specific business after asking you. We never sell your information.</p><h3>Who handles it for us, and where</h3><ul><li>Jotform: our forms and the files you upload (USA and EU)</li><li>Paystack: card and other payments. We never see your card number</li><li>Google: email, calendar bookings, Google Meet sessions and private storage of session recordings (USA)</li><li>GitHub Pages: hosts this website (USA)</li></ul><p>Some of these are outside South Africa. They are bound by their own data protection terms, or the transfer is needed to give you the service you asked for.</p>
+        <h3>How we protect it</h3><p>Access is limited to the owner and the coach assigned to you. Our accounts use strong passwords and two-step sign-in where available, the site uses encrypted connections, and we never see or store card details. If a breach affects your information, we will tell you and the Information Regulator as POPIA requires.</p>
+        <h3>Your consent</h3><p>Our forms ask you to agree before we store anything, and we ask again before sharing your details with any business.</p>
+        <h3>How long we keep it</h3><ul><li>Coaching records (bookings, CVs, session notes): up to 2 years</li><li>Session recordings: 90 days</li><li>Booking details of people who never paid: 12 months</li><li>Talent list details and video profiles: until you ask to be removed</li><li>Payment and invoice records: 5 years, as tax law requires, even after everything else is deleted</li></ul><p>After that we delete or anonymise them.</p>
+        <h3>Cookies and tracking</h3><p>Our website doesn’t use advertising pixels or tracking cookies. If that changes, we will ask for your consent first and update this policy.</p>
+        <h3>Automated decisions</h3><p>No decision about you is made by a computer alone. A person reviews every booking, profile and referral.</p>
+        <h3>Your rights</h3><p>You can ask for a copy of your information, ask us to correct or delete it, object to how we use it, withdraw a consent, or leave the talent list, at any time. Email zeroupoffice@gmail.com from the address you used with us, and we reply within 30 days. When you ask us to delete, we keep only the payment records the law requires. Information Officer: Luke Petrelis.</p><h3>Complaints</h3><p>If you’re unhappy with how we handled your information, please tell us first. You can also complain to South Africa’s Information Regulator (inforegulator.org.za, POPIAComplaints@inforegulator.org.za) or, if you’re in the EU or UK, to your local data protection authority.</p>
       </div></details>
       <details id="business"><summary>Business details</summary><div class="legal-doc">
         <p>These details are given under section 43 of South Africa’s Electronic Communications and Transactions Act.</p>
@@ -567,19 +568,20 @@ footer{border-top:1px solid var(--line);padding-block:44px calc(44px + env(safe-
       </div></details>
       <details id="paia"><summary>PAIA &amp; POPIA Manual</summary><div class="legal-doc">
         <p>This manual is published under section 51 of the Promotion of Access to Information Act 2 of 2000 (PAIA) and the Protection of Personal Information Act 4 of 2013 (POPIA). Last updated: 29 November 2026.</p>
-        <h4>1. Contact details</h4><p>Private body: ZeroUp (Luke Petrelis, sole proprietor). Head of private body and Information Officer: Luke Petrelis. Email: zeroupoffice@gmail.com. Website: zeroup.co.za. Physical and postal address: see Business details.</p>
-        <h4>2. Guide from the Information Regulator</h4><p>The Information Regulator publishes a guide on how to use PAIA and POPIA. It is available at inforegulator.org.za or from the Regulator directly (JD House, 27 Stiemens Street, Braamfontein, Johannesburg).</p>
-        <h4>3. Records we hold</h4><ul><li>Client records: booking forms, contact details, CVs, job details, session notes and correspondence</li><li>Talent list records: profiles, work preferences, consent records</li><li>Business client records: contact details and hiring requests</li><li>Financial records: payment confirmations, invoices, tax records</li><li>Supplier and service provider records, including contracts with coaches</li><li>Website and marketing records</li></ul>
-        <h4>4. Records available without a request</h4><p>Everything published on zeroup.co.za, including our Terms of Use, Privacy Policy and this manual.</p>
-        <h4>5. Records kept under other laws</h4><p>Records may be kept as required by the Income Tax Act, Tax Administration Act, Consumer Protection Act, Electronic Communications and Transactions Act, POPIA and PAIA.</p>
-        <h4>6. How to request a record</h4><p>Send a request on PAIA Form 2 (available from the Information Regulator) to zeroupoffice@gmail.com. Give enough detail to identify the record, say how you want access, and prove your identity. If you ask on behalf of someone else, include their written permission. We reply within 30 days. Any fees allowed under the PAIA Regulations will be told to you before we process the request. You can always ask for your own personal information free of charge under POPIA. If we refuse a request, we explain why, and you may complain to the Information Regulator or apply to court.</p>
-        <h4>7. Personal information we process (POPIA)</h4><ul><li><b>Purpose:</b> delivering coaching, taking payment, running the talent list with consent, answering business hiring requests, keeping legal and tax records</li><li><b>People and information:</b> clients and talent list members (names, contact details, country, time zone, CVs, work history, job preferences, session notes); businesses (contact person, company and role details); coaches and suppliers (contact and payment details)</li><li><b>Who receives it:</b> our coaches, Jotform (forms), Paystack (payments), Google (email and calendar), and a specific business only after the person agrees</li><li><b>Sent outside South Africa:</b> yes. Our providers may store data in the United States and European Union, under data protection safeguards</li><li><b>Security:</b> access limited to the owner and assigned coaches, password-protected accounts with two-step sign-in where available, encrypted connections (HTTPS), no card details stored by us, and deletion when records are no longer needed</li></ul>
-        <h4>8. Availability</h4><p>This manual is available on our website and free of charge by email.</p>
+        <h3>1. Contact details</h3><p>Private body: ZeroUp (Luke Petrelis, sole proprietor). Head of private body and Information Officer: Luke Petrelis. Email: zeroupoffice@gmail.com. Website: zeroup.co.za. Physical and postal address: see Business details.</p>
+        <h3>2. Guide from the Information Regulator</h3><p>The Information Regulator publishes a guide on how to use PAIA and POPIA. It is available at inforegulator.org.za or from the Regulator directly (JD House, 27 Stiemens Street, Braamfontein, Johannesburg).</p>
+        <h3>3. Records we hold</h3><ul><li>Client records: booking forms, contact details, CVs, job details, session notes and correspondence</li><li>Talent list records: profiles, work preferences, consent records</li><li>Business client records: contact details and hiring requests</li><li>Financial records: payment confirmations, invoices, tax records</li><li>Supplier and service provider records, including contracts with coaches</li><li>Website and marketing records</li></ul>
+        <h3>4. Records available without a request</h3><p>Everything published on zeroup.co.za, including our Terms of Use, Privacy Policy and this manual.</p>
+        <h3>5. Records kept under other laws</h3><p>Records may be kept as required by the Income Tax Act, Tax Administration Act, Consumer Protection Act, Electronic Communications and Transactions Act, POPIA and PAIA.</p>
+        <h3>6. How to request a record</h3><p>Send a request on PAIA Form 2 (available from the Information Regulator) to zeroupoffice@gmail.com. Give enough detail to identify the record, say how you want access, and prove your identity. If you ask on behalf of someone else, include their written permission. We reply within 30 days. Any fees allowed under the PAIA Regulations will be told to you before we process the request. You can always ask for your own personal information free of charge under POPIA. If we refuse a request, we explain why, and you may complain to the Information Regulator or apply to court.</p>
+        <h3>7. Personal information we process (POPIA)</h3><ul><li><b>Purpose:</b> delivering coaching, taking payment, running the talent list with consent, answering business hiring requests, keeping legal and tax records</li><li><b>People and information:</b> clients and talent list members (names, contact details, country, time zone, CVs, work history, job preferences, session notes); businesses (contact person, company and role details); coaches and suppliers (contact and payment details)</li><li><b>Who receives it:</b> our coaches, Jotform (forms), Paystack (payments), Google (email and calendar), and a specific business only after the person agrees</li><li><b>Sent outside South Africa:</b> yes. Our providers may store data in the United States and European Union, under data protection safeguards</li><li><b>Security:</b> access limited to the owner and assigned coaches, password-protected accounts with two-step sign-in where available, encrypted connections (HTTPS), no card details stored by us, and deletion when records are no longer needed</li></ul>
+        <h3>8. Availability</h3><p>This manual is available on our website and free of charge by email.</p>
       </div></details>
     </div>
   </div>
 </section>
 
+</main>
 <footer>
   <div class="wrap foot-simple">
     <a class="logo" href="#top"><span class="coin" aria-hidden="true"></span>Zero<b>Up</b></a>
