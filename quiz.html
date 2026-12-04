@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Are you interview-ready? Take the 2-minute test | ZeroUp</title>
+<meta name="description" content="10 quick questions. Find out how ready you really are for your next job interview, and what to fix first.">
+<link rel="canonical" href="https://zeroup.co.za/quiz">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Are you interview-ready? Take the 2-minute test">
+<meta property="og:description" content="10 quick questions. Get your score and what to fix before your next interview.">
+<meta property="og:url" content="https://zeroup.co.za/quiz">
+<meta property="og:image" content="https://zeroup.co.za/quiz-ad.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Geist:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10131a;--ink2:#4a5263;--mute:#7a8191;--line:#e8e1d5;--soft:#fbf8f3;--flame:#ff5b2e;--grad:linear-gradient(135deg,#ffb000,#ff5b2e 45%,#ff3d8b)}
+*{box-sizing:border-box}body{margin:0;font-family:Geist,system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--soft);line-height:1.55;font-size:17px}
+a{color:var(--flame)}
+.top{background:#fff;border-bottom:1px solid var(--line)}.top .w{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;max-width:720px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:8px;font-family:Sora,Geist,sans-serif;font-weight:800;font-size:21px;text-decoration:none;color:var(--ink)}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.logo img{width:28px;height:28px}
+.hero{color:#fff;background:linear-gradient(180deg,rgba(16,19,26,.45),rgba(16,19,26,.85)),url('/hero-video-call.jpg') 60% 35%/cover;padding:40px 20px 46px;text-align:center}
+.hero .k{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#ffb48f}
+.hero h1{font-family:Sora,Geist,sans-serif;font-size:clamp(28px,6vw,44px);line-height:1.1;margin:8px auto 10px;max-width:640px}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#dfe2e8;margin:0 auto;max-width:520px}
+main{max-width:720px;margin:0 auto;padding:22px 16px 50px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 20px;box-shadow:0 18px 40px -30px rgba(16,19,26,.35)}
+.bar{height:8px;background:#f1ebe2;border-radius:99px;overflow:hidden;margin-bottom:16px}.bar i{display:block;height:100%;width:0;background:var(--grad);transition:width .3s}
+.count{font-size:13px;font-weight:700;color:var(--mute);margin-bottom:6px}
+.q{font-family:Sora,Geist,sans-serif;font-weight:800;font-size:21px;line-height:1.3;margin:0 0 16px}
+.opts{display:grid;gap:10px}
+.opt{display:block;width:100%;text-align:left;font:inherit;font-weight:600;font-size:16px;padding:14px 16px;border-radius:16px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.opt:hover,.opt:focus{border-color:var(--flame);outline:none;background:#fff8f3}
+.back{background:none;border:0;color:var(--mute);font:inherit;font-size:14px;margin-top:14px;cursor:pointer;padding:0}
+.score{text-align:center}
+.ring{width:150px;height:150px;border-radius:50%;margin:4px auto 14px;display:flex;align-items:center;justify-content:center;background:conic-gradient(#ff5b2e var(--p,0%),#f1ebe2 0)}
+.ring div{width:118px;height:118px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring b{font-family:Sora,Geist,sans-serif;font-size:40px;line-height:1}.ring small{color:var(--mute);font-size:13px}
+.verdict{font-family:Sora,Geist,sans-serif;font-weight:800;font-size:22px;margin:0 0 6px}
+.fix{text-align:left;margin:18px 0 6px;padding:0;list-style:none}
+.fix li{padding:12px 14px 12px 40px;position:relative;background:var(--soft);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;font-size:15.5px;color:var(--ink2)}
+.fix li:before{content:"!";position:absolute;left:12px;top:12px;width:20px;height:20px;border-radius:50%;background:#fff1e8;color:var(--flame);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.fix li b{color:var(--ink)}
+.cta{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:18px;padding:16px;border-radius:999px;background:var(--grad);color:#fff!important;margin-top:18px;box-shadow:0 14px 30px -12px rgba(255,91,46,.7)}
+.cta small{display:block;font-weight:600;font-size:13px;opacity:.9}
+.alt{display:block;text-align:center;margin-top:12px;font-weight:600;font-size:15px;color:var(--ink2)}
+.note{font-size:12.5px;color:var(--mute);text-align:center;margin-top:18px}
+.start .btn{display:inline-block;text-decoration:none;font-weight:800;font-size:18px;padding:15px 30px;border-radius:999px;background:var(--grad);color:#fff;border:0;cursor:pointer;font-family:inherit}
+.start ul{text-align:left;color:var(--ink2);padding-left:20px;margin:10px 0 18px}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:0 16px 28px}footer a{color:var(--ink2);margin:0 6px}
+</style>
+</head>
+<body>
+<header class="top"><div class="w"><a class="logo" href="/"><img src="/favicon.png" alt="">Zero<b>Up</b></a><a href="/book" style="font-weight:700;font-size:15px;text-decoration:none">Book now</a></div></header>
+<section class="hero">
+  <span class="k">2 minutes · 10 questions · no sign-up</span>
+  <h1>Are you <span>interview-ready?</span></h1>
+  <p>Answer honestly. Get your score and the 3 things to fix before your next interview.</p>
+</section>
+<main>
+  <div class="card" id="app">
+    <div class="start" style="text-align:center">
+      <p style="margin:0 0 4px;font-weight:700">What you'll find out:</p>
+      <ul><li>How ready you really are, out of 100</li><li>The biggest gaps that cost people the job</li><li>What to do about them, today</li></ul>
+      <button class="btn" id="go">Start the test →</button>
+    </div>
+  </div>
+  <p class="note">Your answers stay on your phone. We don't save them or ask for your details.</p>
+</main>
+<footer>© ZeroUp · <a href="/">zeroup.co.za</a> · <a href="/#terms">Terms</a> · <a href="/#privacy">Privacy</a></footer>
+<script>
+(function(){
+var Q=[
+ {q:"Can you answer \"Tell me about yourself\" in under 1 minute, without rambling?",f:"<b>Your opening answer.</b> Most interviews are decided in the first 2 minutes. Have a clear 60-second answer ready."},
+ {q:"Have you practised answering interview questions out loud, with another person?",f:"<b>Practise out loud.</b> Answers that sound fine in your head often fall apart when you say them under pressure."},
+ {q:"Is your CV updated and tailored for the job you're applying for?",f:"<b>Your CV.</b> A general CV gets ignored. Match it to the job so the interviewer sees why you fit."},
+ {q:"Can you give a real example of a problem you solved at work or school (situation, what you did, the result)?",f:"<b>Real examples.</b> \"Tell me about a time...\" questions need short stories with a clear result. Prepare 3 of them."},
+ {q:"Do you know what the company does and why you want to work there?",f:"<b>Company research.</b> \"Why do you want to work here?\" catches many people out. Spend 15 minutes on their website first."},
+ {q:"Do you know how to answer \"What are your weaknesses?\" honestly, without hurting your chances?",f:"<b>The weakness question.</b> Pick a real weakness and show what you're doing to improve it."},
+ {q:"Do you have 2–3 good questions to ask the interviewer at the end?",f:"<b>Your questions.</b> Saying \"No questions\" makes you look less interested. Have 2–3 ready."},
+ {q:"Do you know what salary to ask for if they ask you?",f:"<b>Salary.</b> Know a realistic range for the role so you don't undersell yourself or price yourself out."},
+ {q:"For an online interview, is your camera, microphone, light and background ready?",f:"<b>Your online setup.</b> Bad sound or a dark, messy background distracts the interviewer. Test it the day before."},
+ {q:"Do you stay calm and confident when you're nervous or don't know an answer?",f:"<b>Nerves.</b> Practising with a real person is the fastest way to feel calm in the real interview."}
+];
+var A={yes:10,some:5,no:0},ans=[],i=0,app=document.getElementById('app');
+var q=new URLSearchParams(location.search),coach=(q.get('coach')||'').replace(/[^A-Za-z \-']/g,'').slice(0,40).trim();
+function bookUrl(){return '/book'+(coach?'?coach='+encodeURIComponent(coach):'');}
+function render(){
+ if(i>=Q.length)return result();
+ var p=Math.round(i/Q.length*100);
+ app.innerHTML='<div class="count">Question '+(i+1)+' of '+Q.length+'</div><div class="bar"><i style="width:'+p+'%"></i></div><p class="q">'+Q[i].q+'</p><div class="opts"><button class="opt" data-v="yes">✅ Yes, definitely</button><button class="opt" data-v="some">🤔 Sort of / not sure</button><button class="opt" data-v="no">❌ No, not really</button></div>'+(i?'<button class="back">← Back</button>':'');
+ app.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){ans[i]=b.dataset.v;i++;render();window.scrollTo({top:app.offsetTop-20,behavior:'smooth'});};});
+ var bk=app.querySelector('.back');if(bk)bk.onclick=function(){i--;render();};
+}
+function result(){
+ var s=0;ans.forEach(function(a){s+=A[a];});
+ var v,t;
+ if(s>=80){v="You're nearly there! 💪";t="You're well prepared. One practice run with a real HR professional will polish the last details.";}
+ else if(s>=50){v="Close, but not ready yet 😬";t="You have a base to work with, but these gaps are exactly what cost people the job.";}
+ else{v="You're not interview-ready yet 😟";t="Don't worry, most people score here before they practise. The good news: this is all fixable.";}
+ var gaps=[];ans.forEach(function(a,k){if(a==='no')gaps.push(Q[k].f);});ans.forEach(function(a,k){if(a==='some')gaps.push(Q[k].f);});
+ gaps=gaps.slice(0,3);
+ app.innerHTML='<div class="score"><div class="ring" style="--p:'+s+'%"><div><b>'+s+'</b><small>out of 100</small></div></div><p class="verdict">'+v+'</p><p style="margin:0;color:var(--ink2)">'+t+'</p></div>'+
+ (gaps.length?'<p style="font-weight:800;margin:20px 0 0">Fix these first:</p><ul class="fix"><li>'+gaps.join('</li><li>')+'</li></ul>':'')+
+ '<a class="cta" href="'+bookUrl()+'">Book now: practise with a real HR professional<small>30 minutes, live, built around your job · from R349</small></a>'+
+ '<a class="alt" href="'+bookUrl()+'">See all packages (from R100) →</a>'+
+ '<button class="back" id="again" style="display:block;margin:16px auto 0">↺ Take the test again</button>';
+ document.getElementById('again').onclick=function(){ans=[];i=0;render();};
+}
+document.getElementById('go').onclick=render;
+})();
+</script>
+</body>
+</html>
