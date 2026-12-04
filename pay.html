@@ -83,11 +83,11 @@ footer a{color:var(--ink2);margin:0 8px}
 var P={
  mock:{n:"Mock Interview (30 min)",r:"R349",u:"zeroup-mock-interview",x:"Pay by card or Instant EFT and you go straight to the calendar to pick your time. Paying by bank transfer? We email you the calendar link once it reflects, usually within 24 hours."},
  ready:{n:"Interview Ready package",r:"R799",u:"zeroup-interview-ready",x:"Pay by card or Instant EFT and you go straight to the calendar to pick your time. Paying by bank transfer? We email you the calendar link once it reflects, usually within 24 hours. We also email you to collect your current CV (if you have one)."},
- cv:{n:"CV Rewrite",r:"R499",u:"zeroup-cv-rewrite",x:"Once payment is in, we email you within 24 hours to get started on your CV. You get it back in Word and PDF."},
+ cv:{n:"CV Rewrite",r:"R100",u:"zeroup-cv-rewrite",x:"Once payment is in, we email you within 24 hours to get started on your CV. You get it back in Word and PDF."},
  guide:{n:"Interview Answer Guide (PDF)",r:"R199",u:"zeroup-answer-guide",x:"Once payment is in, your guide is emailed to you within 24 hours."}
 };
 var q=new URLSearchParams(location.search),s=(q.get("s")||"").toLowerCase(),k="mock";
-if(/guide|199/.test(s))k="guide";else if(/cv rewrite|499/.test(s))k="cv";else if(/ready|799/.test(s))k="ready";else if(P[s])k=s;
+if(/guide|199/.test(s))k="guide";else if(/cv rewrite/.test(s))k="cv";else if(/ready|799/.test(s))k="ready";else if(P[s])k=s;
 var p=P[k],c=(q.get("code")||"").replace(/[^A-Za-z0-9-]/g,"").slice(0,20);
 document.getElementById("item").textContent=p.n;
 document.getElementById("price").textContent=p.n+": "+p.r;
