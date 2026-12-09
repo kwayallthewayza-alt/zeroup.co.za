@@ -106,8 +106,8 @@ function result(){
  gaps=gaps.slice(0,3);
  app.innerHTML='<div class="score"><div class="ring" style="--p:'+s+'%"><div><b>'+s+'</b><small>out of 100</small></div></div><p class="verdict">'+v+'</p><p style="margin:0;color:var(--ink2)">'+t+'</p></div>'+
  (gaps.length?'<p style="font-weight:800;margin:20px 0 0">Fix these first:</p><ul class="fix"><li>'+gaps.join('</li><li>')+'</li></ul>':'')+
- '<a class="cta" href="'+bookUrl()+'">Book now: practise with a real HR professional<small>30 minutes, live, built around your job · from R349</small></a>'+
- '<a class="alt" href="'+bookUrl()+'">See all packages (from R100) →</a>'+
+ '<a class="cta" href="'+bookUrl()+'">Book now: practise with a real HR professional<small>30 minutes, live, built around your job · from $29</small></a>'+
+ '<a class="alt" href="'+bookUrl()+'">See all packages (from $12) →</a>'+
  '<button class="back" id="again" style="display:block;margin:16px auto 0">↺ Take the test again</button>';
  document.getElementById('again').onclick=function(){ans=[];i=0;render();};
 }
